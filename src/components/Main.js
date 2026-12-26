@@ -14,7 +14,7 @@ function Main(props)
 						return (
 							<div key={index }>
 								<Card human={props.db[index] }></Card>
-								<img src={props.db[index].photo}></img>
+								{/*<img src={props.db[index].photo}></img>*/}
 							</div>
 						)
 					}
